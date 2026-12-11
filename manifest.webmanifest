@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Tấn Trí AOV V4.3 HD RESTORE + ZOOM",
-  "short_name": "AOV V4.3",
+  "name": "Tấn Trí AOV V4.4 MANUAL ZOOM",
+  "short_name": "AOV V4.4",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
