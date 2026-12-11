@@ -1,1 +1,2 @@
-V4.2: sửa dấu tiếng Việt, giữ chữ hoa/thường, ghim preview laptop/iOS. Upload 6 file vào GitHub Pages, mở lại app. Giữ nguyên các tính năng V4.1.
+V4.3 HD RESTORE + ZOOM
+Giải nén 6 tệp và upload đè vào GitHub Pages. Chọn ảnh rồi dùng − Ảnh / + Zoom / 100% hoặc thanh zoom. Phục hồi HD sử dụng lọc ảnh và nội suy, không AI; không thể khôi phục chi tiết đã mất. Lưu dự án trước khi cập nhật.
