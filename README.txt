@@ -1,4 +1,4 @@
-V4.4 MANUAL ZOOM
-Giữ V4.2 và thêm thu/phóng ảnh, không có phục hồi HD.
-Giải nén 6 file, upload đè thư mục gốc GitHub Pages.
-Lưu dự án trước khi cập nhật.
+V4.5 GAMING FONT
+Upload 6 file vao GitHub Pages. Giu V4.4 lam ban sao.
+Chon AOV Gaming Block o Font chu, hoac HOT PICK BLOCK de ap dung mau cam do.
+Font vector hoat dong offline, chu hoa co dau; chu thuong dung font du phong. Khong AI.
