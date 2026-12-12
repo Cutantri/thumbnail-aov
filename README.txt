@@ -1,1 +1,1 @@
-V4.6 TEXT BACKDROP — thay toàn bộ 6 file trên GitHub Pages. Chọn lớp chữ > BẬT NỀN > chỉnh độ đậm, mờ viền, màu, kích thước; Kéo di chuyển NỀN để kéo riêng. TẮT NỀN để ẩn. Không AI. Lưu dự án trước khi cập nhật.
+V4.7 FULL BACKDROP — thay toàn bộ 6 file trên GitHub Pages. Chọn lớp chữ > BẬT NỀN > FULL NGANG hoặc FULL KHUNG; chỉnh kích thước theo khung ảnh 1–300%, độ đậm, màu, mờ viền; Kéo di chuyển NỀN để kéo riêng. TẮT NỀN để ẩn. Không AI. Lưu dự án trước khi cập nhật.
