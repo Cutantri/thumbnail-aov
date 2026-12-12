@@ -1,4 +1,1 @@
-V4.5 GAMING FONT
-Upload 6 file vao GitHub Pages. Giu V4.4 lam ban sao.
-Chon AOV Gaming Block o Font chu, hoac HOT PICK BLOCK de ap dung mau cam do.
-Font vector hoat dong offline, chu hoa co dau; chu thuong dung font du phong. Khong AI.
+V4.6 TEXT BACKDROP — thay toàn bộ 6 file trên GitHub Pages. Chọn lớp chữ > BẬT NỀN > chỉnh độ đậm, mờ viền, màu, kích thước; Kéo di chuyển NỀN để kéo riêng. TẮT NỀN để ẩn. Không AI. Lưu dự án trước khi cập nhật.
