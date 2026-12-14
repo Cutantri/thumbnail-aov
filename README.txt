@@ -1,1 +1,4 @@
-V4.8 COLOR PRO — 1448 mẫu phối màu. Chọn lớp chữ > Kho màu chữ PRO. Chọn nhóm hoặc tìm màu, bấm mẫu. Tắt tùy chọn áp dụng cả viền/glow nếu chỉ muốn đổi màu. Mọi màu có thể sửa tiếp. Giữ V4.7 FULL BACKDROP, không AI. Lưu dự án trước khi cập nhật, giải nén và tải đè 6 file lên GitHub, Commit changes. Nếu còn V4.7, tải lại trang sau khi GitHub Pages triển khai xong.
+TẤN TRÍ AOV V4.9 LUXURY FRAME PRO
+Giải nén 6 file và upload đè lên GitHub Pages. Giữ V4.8 để sao lưu.
+Chọn lớp ảnh > Thay ảnh hoặc Kéo ảnh trong khung. Khóa khung để tránh dịch chuyển khi chỉnh tay.
+Không AI tạo sinh. Lưu dự án trước khi cập nhật.

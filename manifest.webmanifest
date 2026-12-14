@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "Tấn Trí AOV V4.8 COLOR PRO",
-  "short_name": "AOV V4.8",
+  "name": "Tấn Trí AOV V4.9 LUXURY FRAME PRO",
+  "short_name": "AOV V4.9",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0a1020",
-  "theme_color": "#10192c",
+  "background_color": "#0d0e11",
+  "theme_color": "#141416",
   "icons": [
     {
       "src": "icon-192.png",
